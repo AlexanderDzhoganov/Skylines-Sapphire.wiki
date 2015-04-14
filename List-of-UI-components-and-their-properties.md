@@ -1,7 +1,7 @@
 #### WORK IN PROGRESS - A LOT OF INFO FROM THIS SECTION IS STILL MISSING
 #### FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 
-#### Properties shared by all components
+## Properties shared by all components
 
 Name                 | Type    | Description
 ---------------------|---------|-------------------------------------------------------------
@@ -28,7 +28,7 @@ tooltipAnchor        | enum    | Values: `TopRight`, `TopLeft`, `BottomRight`, `
 bringTooltipToFront  | bool    | 
 tooltip              | string  | Tooltip message when you hover over the component
 
-#### UIPanel
+## UIPanel
 
 Name                        | Type           | Description
 ----------------------------|----------------|-------------------------------------------------------------
@@ -45,7 +45,8 @@ autoLayoutStart             | enum           |
 useCenter                   | bool           |
 autoLayoutPadding           | RectOffset     |
 
-### UIButton
+## UIButton
+
 Name                        | Type           | Description
 ----------------------------|----------------|-------------------------------------------------------------
 atlas                       | UITextureAtlas | Sprite atlas that this component uses
@@ -82,7 +83,8 @@ pressedColor                | Color32        | Tint color when `buttonState`=`Pr
 focusedColor                | Color32        | Tint color when `buttonState`=`Focused`
 disabledColor               | Color32        | Tint color when `buttonState`=`Disabled`
 
-### UILabel
+## UILabel
+
 - `atlas` - SpriteAtlas - Sprite atlas that this component uses
 - `backgroundSprite` - string
 - `prefix` - string
@@ -97,7 +99,8 @@ disabledColor               | Color32        | Tint color when `buttonState`=`Di
 - `padding` - RectOffset
 - `tabSize`
 
-### UIScrollablePanel
+## UIScrollablePanel
+
 - `useScrollMomentum` - bool
 - `useTouchMouseScroll` - bool
 - `scrollWithArrowKeys` - bool
@@ -116,7 +119,7 @@ disabledColor               | Color32        | Tint color when `buttonState`=`Di
 - `scrollWheelAmount` - float
 - `scrollWheelDirection` - `Horizontal`, `Vertical`
 
-### UIMultiStateButton
+## UIMultiStateButton
 - See `1.7 Working with UIMultiStateButtons`
 
 and many more. You can look up properties using ModTools or by opening `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll` with [ILSpy](http://ilspy.net/) and looking at the list of `ColossalManaged.UI` classes and their properties.
