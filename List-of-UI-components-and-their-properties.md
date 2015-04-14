@@ -29,17 +29,21 @@ bringTooltipToFront  | bool    |
 tooltip              | string  | Tooltip message when you hover over the component
 
 #### UIPanel
-- `atlas` - SpriteAtlas - Sprite atlas that this component uses
-- `flip` - bool
-- `backgroundSprite` - Sprite - example: `<backgroundSprite>mySprite</backgroundSprite>`
-- `padding` - RectOffset
-- `autoLayout` - bool - Whether the panel should auto-layout its children
-- `autoFitChildrenHorizontally`, `autoFitChildrenVertically` - bool
-- `wrapLayout` - bool
-- `autoLayoutDirection` - `Horizontal` or `Vertical`
-- `autoLayoutStart` 
-- `useCenter` - bool
-- `autoLayoutPadding`
+
+Name                 | Type        | Description
+---------------------|-------------|-------------------------------------------------------------
+atlas                | SpriteAtlas | Sprite atlas that this component uses
+flip                 | bool        |
+backgroundSprite     | string      | Background sprite for the panel. Example: `<backgroundSprite>mySprite</backgroundSprite>`
+padding              | RectOffset  | Example: `<padding>2, 2, 0, 0</padding>`
+autoLayout           | bool        | Whether the panel should auto-layout its children
+autoFitChildrenHorizontally | bool |
+autoFitChildrenVertically  | bool |
+wrapLayout | bool |
+autoLayoutDirection | enum | Values: `Horizontal`, `Vertical`
+autoLayoutStart | enum |
+useCenter | bool |
+autoLayoutPadding
 
 ### UIButton
 - `atlas` - SpriteAtlas - Sprite atlas that this component uses
