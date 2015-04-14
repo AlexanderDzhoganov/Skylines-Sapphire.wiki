@@ -8,22 +8,22 @@ FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 - [UILabel](#uilabel)
 - [UIScrollablePanel](#uiscrollablepanel)
 - [UIMultiStateButton](#uimultistatebutton)
-- UICheckBox
-- UIColorField
-- UIDragHandle
-- UIDropDown
-- UIGraph
-- UIListBox
-- UIProgressBar
-- UIRadialChart
-- UIRadialSprite
-- UIResizeHandle
-- UIScrollbar
-- UISlicedSprite
-- UITabstrip
-- UITextField
-- UITiledSprite
-- UIUriSprite
+- [UICheckBox](#uicheckbox)
+- [UIColorField](#uicolorfield)
+- [UIDragHandle](#uidraghandle)
+- [UIDropDown](#uidropdown)
+- [UIGraph](#uigraph)
+- [UIListBox](#uilistbox)
+- [UIProgressBar](#uiprogressbar)
+- [UIRadialChart](#uiradialchart)
+- [UIRadialSprite](#uiradialsprite)
+- [UIResizeHandle](#uiresizehandle)
+- [UIScrollbar](#uiscrollbar)
+- [UISlicedSprite](#uislicedsprite)
+- [UITabstrip](#uitabstrip)
+- [UITextField](#uitextfield)
+- [UITiledSprite](#uitiledsprite)
+- [UIUriSprite](#uiurisprite)
 
 ## Properties shared by all components
 
