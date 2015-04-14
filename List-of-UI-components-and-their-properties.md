@@ -2,12 +2,12 @@
 #### FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 
 ## Table of Contents
-- [Properties shared by all components](#Properties-shared-by-all-components)
-- [UIPanel](#UIPanel)
-- [UIButton](#UIButton)
-- [UILabel](#UILabel)
-- [UIScrollablePanel](#UIScrollablePanel)
-- [UIMultiStateButton](#UIMultiStateButton)
+- [Properties shared by all components](#properties-shared-by-all-components)
+- [UIPanel](#uipanel)
+- [UIButton](#uibutton)
+- [UILabel](#uilabel)
+- [UIScrollablePanel](#uiscrollablePanel)
+- [UIMultiStateButton](#uimultiStateButton)
 
 ## Properties shared by all components
 
