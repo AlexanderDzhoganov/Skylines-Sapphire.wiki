@@ -5,4 +5,4 @@ Anyone can edit this wiki so feel free to contribute new information to it.
 
 The articles are on the sidebar to the right.
 
-## New users should start here - [Begginer's Guide](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Sapphire:-Beginner's-Guide)
+## New users should start here - [Beginner's Guide](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Sapphire:-Beginner's-Guide)
