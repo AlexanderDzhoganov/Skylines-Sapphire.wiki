@@ -2,30 +2,30 @@
 
 #### Properties shared by all components
 
-Name               | Type    | Description
--------------------|---------|-------------------------------------------------------------
-`isEnabled`        | bool    | Controls whether the component is enabled (e.g. button is clickable)
-`isVisible`        | bool    | Controls whether the component is visible
-`isInteractive`    | bool    |
-`autoSize`         | bool    | Auto-sized components will auto-resize to fit theor contents
-`clipChildren`     | bool    | Whether the component will clip its children or not
-`anchor`           | enum    | Anchor of the component e.g. <anchor>Top|Right</anchor>. 
-`opacity`          | float   | Opacity of the component from 0.0 to 1.0
-`color`            | Color32 | Color tint of the component. Will be multiplied with the sprite.
-`disabledColor`    | Color32 | Color tint of the component when isEnabled = false
-`area`             | Rect    |
-`limits`           |         |
-`size`             | Vector2 | Size of the component in pixels e.g `<size>16.0, 12.0</size>`
-`relativePosition` | Vector3 | Position of the component (in pixels) relative to its parent
-`pivot`            | enum    |
-`arbitraryPivotOffset` |     | 
-`zOrder`           | int     | Z-order of the component. Components with higher zOrder values will appear in front of components with  lower ones.
-`width`, `height`  | float   | same as `<size>` but split into two different properties
-`minimumSize`      | Vector2 | Minimum size of the component
-`maximumSize`     | Vector2 | Maximum size of the component
-`tooltipAnchor`   | enum    |
-`bringTooltipToFront` | bool | 
-`tooltip`           | string | Tooltip message when you hover over the component
+Name                 | Type    | Description
+---------------------|---------|-------------------------------------------------------------
+isEnabled            | bool    | Controls whether the component is enabled (e.g. button is clickable)
+isVisible            | bool    | Controls whether the component is visible
+isInteractive        | bool    |
+autoSize             | bool    | Auto-sized components will auto-resize to fit theor contents
+clipChildren         | bool    | Whether the component will clip its children or not
+anchor               | enum    | Anchor of the component e.g. <anchor>Top|Right</anchor>. 
+opacity              | float   | Opacity of the component from 0.0 to 1.0
+color                | Color32 | Color tint of the component. Will be multiplied with the sprite.
+disabledColor        | Color32 | Color tint of the component when isEnabled = false
+area                 | Rect    |
+limits               |         |
+size                 | Vector2 | Size of the component in pixels e.g `<size>16.0, 12.0</size>`
+relativePosition     | Vector3 | Position of the component (in pixels) relative to its parent
+pivot                | enum    |
+arbitraryPivotOffset |         | 
+zOrder               | int     | Z-order of the component. Components with higher zOrder values will appear in front of components with  lower ones.
+width, height        | float   | same as `<size>` but split into two different properties
+minimumSize          | Vector2 | Minimum size of the component
+maximumSize          | Vector2 | Maximum size of the component
+tooltipAnchor        | enum    |
+bringTooltipToFront  | bool    | 
+tooltip              | string  | Tooltip message when you hover over the component
 
 #### UIPanel
 - `atlas` - SpriteAtlas - Sprite atlas that this component uses
