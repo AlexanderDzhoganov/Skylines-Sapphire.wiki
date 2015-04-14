@@ -7,8 +7,6 @@ ModTools a vital part of the Sapphire workflow. It allows you to inspect the UI 
 ## Contact me
 Find me as `nlight` at `#skylines-modders` at `irc.esper.net` or message me on reddit `/u/nlight` if you have any questions, suggestions, feedback, want to show me what you've done, found bugs, feeling happy, feeling sad.. you get the idea :)
 
-## Note: This document is `Work In Progress` and will be updated with time.
-
 ## Creating a new skin for Sapphire
 
 Making a new skin for Sapphire is a straight-forward process. Here is an overview of the steps neccessary to create a skin:
