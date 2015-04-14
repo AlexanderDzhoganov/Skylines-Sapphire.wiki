@@ -30,39 +30,57 @@ tooltip              | string  | Tooltip message when you hover over the compone
 
 #### UIPanel
 
-Name                        | Type        | Description
-----------------------------|-------------|-------------------------------------------------------------
-atlas                       | SpriteAtlas | Sprite atlas that this component uses
-flip                        | bool        |
-backgroundSprite            | string      | Background sprite for the panel. Example: `<backgroundSprite>mySprite</backgroundSprite>`
-padding                     | RectOffset  | Example: `<padding>2, 2, 0, 0</padding>`
-autoLayout                  | bool        | Whether the panel should auto-layout its children
-autoFitChildrenHorizontally | bool        |
-autoFitChildrenVertically   | bool        |
-wrapLayout                  | bool        |
-autoLayoutDirection         | enum        | Values: `Horizontal`, `Vertical`
-autoLayoutStart             | enum        |
-useCenter                   | bool        |
-autoLayoutPadding           | RectOffset  |
+Name                        | Type           | Description
+----------------------------|----------------|-------------------------------------------------------------
+atlas                       | UITextureAtlas | Sprite atlas that this component uses
+flip                        | bool           |
+backgroundSprite            | string         | Background sprite for the panel. Example: `<backgroundSprite>mySprite</backgroundSprite>`
+padding                     | RectOffset     | Example: `<padding>2, 2, 0, 0</padding>`
+autoLayout                  | bool           | Whether the panel should auto-layout its children
+autoFitChildrenHorizontally | bool           |
+autoFitChildrenVertically   | bool           |
+wrapLayout                  | bool           |
+autoLayoutDirection         | enum           | Values: `Horizontal`, `Vertical`
+autoLayoutStart             | enum           |
+useCenter                   | bool           |
+autoLayoutPadding           | RectOffset     |
 
 ### UIButton
-- `atlas` - SpriteAtlas - Sprite atlas that this component uses
-- `buttonState` - `Normal`, `Hovered`, `Disabled`, `Pressed`, `Focused`
-- `wordWrap` - bool
-- `normalBgSprite`, `hoveredBgSprite`, `focusedBgSprite`, `pressedBgSprite`, `disabledBgSprite` - string
-- `normalFgSprite`, `hoveredFgSprite`, `focusedFgSprite`, `pressedFgSprite`, `disabledFgSprite` - string
-- `disabledBottomColor` - Color32
-- `tabStrip`
-- `autoSize` - bool
-- `horizontalAlignment` - `Left`, `Center` or `Right`
-- `verticalAlignment` - `Top`, `Middle` or `Bottom`
-- `textHorizontalAlignment` - `Left`, `Center` or `Right`
-- `textVerticalAlignment` - `Top`, `Middle` or `Bottom`
-- `textPadding` - RectOffset
-- `textColor`, `hoveredTextColor`, `pressedTextColor`, `focusedTextColor` - Color32 - Color of the button's text
-- `text` - Text of the button
-- `textScale` - Text scale
-- `color`, `hoveredColor`, `pressedColor`, `focusedColor` - Color32
+Name                        | Type           | Description
+----------------------------|----------------|-------------------------------------------------------------
+atlas                       | UITextureAtlas | Sprite atlas that this component uses
+buttonState                 | enum           | Values: `Normal`, `Hovered`, `Disabled`, `Pressed`, `Focused`
+wordWrap                    | bool           |
+normalBgSprite              | string         | Name of the background sprite when `buttonState`=`Normal`
+hoveredBgSprite             | string         | Name of the background sprite when `buttonState`=`Hovered`
+focusedBgSprite             | string         | Name of the background sprite when `buttonState`=`Focused`
+pressedBgSprite             | string         | Name of the background sprite when `buttonState`=`Pressed`
+disabledBgSprite            | string         | Name of the background sprite when `buttonState`=`Disabled`
+normalFgSprite              | string         | Name of the foreground sprite when `buttonState`=`Normal`
+hoveredFgSprite             | string         | Name of the foreground sprite when `buttonState`=`Hovered`
+focusedFgSprite             | string         | Name of the foreground sprite when `buttonState`=`Focused`
+pressedFgSprite             | string         | Name of the foreground sprite when `buttonState`=`Pressed`
+disabledFgSprite            | string         | Name of the foreground sprite when `buttonState`=`Disabled`
+disabledBottomColor         | Color32        |
+tabStrip                    |                |
+autoSize                    | bool           |
+horizontalAlignment         | enum           | Values: `Left`, `Center`, `Right`
+verticalAlignment           | enum           | Values: `Top`, `Middle`, `Bottom`
+textHorizontalAlignment     | enum           | Values: `Left`, `Center`, `Right`
+textVerticalAlignment       | enum           | Values: `Top`, `Middle`, `Bottom`
+textPadding                 | RectOffset     |
+textColor                   | Color32        | Text color when `buttonState`=`Normal`
+hoveredTextColor            | Color32        | Text color when `buttonState`=`Hovered`
+pressedTextColor            | Color32        | Text color when `buttonState`=`Pressed`
+focusedTextColor            | Color32        | Text color when `buttonState`=`Focused`
+disabledTextColor           | Color32        | Text color when `buttonState`=`Disabled`
+text                        | string         | Text of the button
+textScale                   | float          | Text scale, default value: `1.0`
+color                       | Color32        | Tint color when `buttonState`=`Normal`
+hoveredColor                | Color32        | Tint color when `buttonState`=`Hovered`
+pressedColor                | Color32        | Tint color when `buttonState`=`Pressed`
+focusedColor                | Color32        | Tint color when `buttonState`=`Focused`
+disabledColor               | Color32        | Tint color when `buttonState`=`Disabled`
 
 ### UILabel
 - `atlas` - SpriteAtlas - Sprite atlas that this component uses
