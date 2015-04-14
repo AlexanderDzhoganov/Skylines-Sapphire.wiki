@@ -94,7 +94,7 @@ disabledColor               | Color32        | Tint color when `buttonState`=`Di
 ## UILabel
 
 Name              | Type           | Description
-------------------|----------------|-------------------------------------------------------------
+------------------|----------------|---------------------------------------
 atlas             | UITextureAtlas | Sprite atlas that this component uses
 backgroundSprite  | string         | Background sprite
 prefix            | string         | Label text prefix
@@ -111,23 +111,25 @@ tabSize           |                |
 
 ## UIScrollablePanel
 
-- `useScrollMomentum` - bool
-- `useTouchMouseScroll` - bool
-- `scrollWithArrowKeys` - bool
-- `freeScroll` - bool
-- `atlas` - SpriteAtlas
-- `backgroundSprite` - string
-- `autoReset` - bool
-- `scrollPadding` - RectOffset
-- `autoLayout` - bool
-- `wrapLayout` - bool
-- `autoLayoutDirection` - `Horizontal`, `Vertical`
-- `autoLayoutStart` - `TopLeft`, `BottomLeft`, `TopRight`, `BottomRight`
-- `useCenter` - bool
-- `autoLayoutPadding` - RectOffset
-- `scrollPosition` - float
-- `scrollWheelAmount` - float
-- `scrollWheelDirection` - `Horizontal`, `Vertical`
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+useScrollMomentum    | bool           | 
+useTouchMouseScroll  | bool           | 
+scrollWithArrowKeys  | bool           | 
+freeScroll           | bool           | 
+atlas                | UITextureAtlas | 
+backgroundSprite     | string         | 
+autoReset            | bool           | 
+scrollPadding        | RectOffset     | 
+autoLayout           | bool           | 
+wrapLayout           | bool           | 
+autoLayoutDirection  | enum           | Values: `Horizontal`, `Vertical`
+autoLayoutStart      | enum           | Values: `TopLeft`, `BottomLeft`, `TopRight`, `BottomRight`
+useCenter            | bool           | 
+autoLayoutPadding    | RectOffset     |
+scrollPosition       | float          |
+scrollWheelAmount    | float          |  
+scrollWheelDirection | enum           | Values: `Horizontal`, `Vertical`
 
 ## UIMultiStateButton
 - See `1.7 Working with UIMultiStateButtons`
