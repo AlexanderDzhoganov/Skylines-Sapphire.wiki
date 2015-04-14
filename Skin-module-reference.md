@@ -196,4 +196,4 @@ You can tell Sapphire that a specific property should be set only if the user is
 </Component>
 ```
 
-The strings you can pass to the `aspect` attribute can be `16:9`, `16:10`, `4:3`, `21:9`.
+The strings you can pass to the `aspect` attribute can be any of `any`, `16:9`, `16:10`, `4:3`, `21:9`. All properties without an `aspect` attribute use `any` by default.
