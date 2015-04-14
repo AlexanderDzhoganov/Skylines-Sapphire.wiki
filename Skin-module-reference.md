@@ -6,6 +6,7 @@
 - 1.4 [Sticky properties](#14-sticky-properties)
 - 1.5 [Raw colors](#15-raw-colors)
 - 1.6 [Working with UIMultiStateButtons](#16-working-with-uimultistatebuttons)
+- 1.7 [Aspect attribute](#17-aspect-attribute)
 
 ### 1.0 Overview of a module
 
@@ -183,3 +184,16 @@ Index is the zero- based index of the state. Type is one of "foreground" or "bac
 	</SpriteState>
 </Component>
 ```
+
+### 1.7 Aspect attribute
+
+You can tell Sapphire that a specific property should be set only if the user is running a specific aspect-ratio. For example to set two different relativePosition's to component `Foobar` you could use:
+
+```xml
+<Component name="FooBar">
+  <relativePosition aspect="16:9">120.0, 12.0</relativePosition>
+  <relativePosition aspect="16:10">130.0, 14.0</relativePosition>
+</Component>
+```
+
+The strings you can pass to the `aspect` attribute can be `16:9`, `16:10`, `4:3`, `21:9`.
