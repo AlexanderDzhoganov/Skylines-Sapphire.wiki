@@ -11,16 +11,16 @@ Find me as `nlight` at `#skylines-modders` at `irc.esper.net` or message me on r
 
 Making a new skin for Sapphire is a straight-forward process. Here is an overview of the steps neccessary to create a skin:
 
-- 1. Download the example skin and the template skin
-- 2. Edit SapphireSkin.cs
-- 3. Edit skin.xml
+- 1. [Download the example skin and the template skin](#1-download-and-extract-the-example-and-template-skins)
+- 2. [Edit SapphireSkin.cs](#2-edit-sapphireskincs)
+- 3. [Edit skin.xml](#3-edit-skinxml)
   - 3.1 Define your skin modules
   - 3.2 Define your skin sprites
   - 3.3 Define your skin colors
-- 4. Writing your first skin module
-- 5. Basic workflow
-- 6. Publishing your skin on Steam Workshop
-- 7. Additional resources
+- 4. [Writing your first skin module](#4-writing-a-skin-module)
+- 5. [Basic workflow](#5-basic-workflow)
+- 6. [Publishing your skin on Steam Workshop](#6-publishing-your-skin)
+- 7. [Additional resources](#7-additional-resources)
 
 ### 1. Download and extract the example and template skins
 
