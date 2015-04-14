@@ -219,4 +219,5 @@ Note that if a user subscribes to your skin but not to Sapphire itself it will n
 
 - [Module reference](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference) - thoroughly describes the syntax of skin modules. Look here for advanced usage instructions.
 - [FAQ](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/FAQ)
+- [List of UI components and their properties](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/List-of-UI-components-and-their-properties)
 - [Examples](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Examples)
