@@ -125,7 +125,7 @@ You can use either RGBA notation or HTML hex notation for your colors.
 
 ### 4. Writing a skin module
 
-#### Note: For detailed information on writing skin modules please [refer to this document](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/blob/master/MODULE_REFERENCE.md)
+#### Note: For detailed information on writing skin modules please see [Skin module reference](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference).
 
 Skin modules are the core of your skin. They define the UI components and properties that your skin modifies. You can modify any property of any UIComponent in the hierarchy.
 
@@ -222,6 +222,6 @@ Note that if a user subscribes to your skin but not to Sapphire itself it will n
 
 ### 7. Additional resources
 
-- [Module reference](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/blob/master/MODULE_REFERENCE.md) - thoroughly describes the syntax of skin modules. Look here for advanced usage instructions.
-- [FAQ](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/blob/master/FREQUENTLY_ASKED_QUESTIONS.md)
-- [Examples](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/blob/master/EXAMPLES.md)
+- [Module reference](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference) - thoroughly describes the syntax of skin modules. Look here for advanced usage instructions.
+- [FAQ](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/FAQ)
+- [Examples](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Examples)
