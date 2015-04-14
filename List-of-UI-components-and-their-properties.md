@@ -51,7 +51,7 @@ wrapLayout                  | bool           |
 autoLayoutDirection         | enum           | Values: `Horizontal`, `Vertical`
 autoLayoutStart             | enum           |
 useCenter                   | bool           |
-autoLayoutPadding           | RectOffset     |
+autoLayoutPadding           | RectOffset     | Padding is added to every item, no matter how many items in the panel
 
 ## UIButton
 
@@ -72,7 +72,7 @@ pressedFgSprite             | string         | Name of the foreground sprite whe
 disabledFgSprite            | string         | Name of the foreground sprite when `buttonState`=`Disabled`
 disabledBottomColor         | Color32        |
 tabStrip                    |                |
-autoSize                    | bool           |
+autoSize                    | bool           | Default: False, standard text gives height 18
 horizontalAlignment         | enum           | Values: `Left`, `Center`, `Right`
 verticalAlignment           | enum           | Values: `Top`, `Middle`, `Bottom`
 textHorizontalAlignment     | enum           | Values: `Left`, `Center`, `Right`
@@ -101,7 +101,7 @@ prefix            | string         | Label text prefix
 suffix            | string         | Label text suffix
 text              | string         | Label text
 textColor         | Color32        | Color of the label's text
-autoSize          | bool           | 
+autoSize          | bool           | Default: True, standard text gives height 18
 autoHeight        | bool           | 
 wordWrap          | bool           | 
 textAlignment     | enum           | Values: `Left`, `Center`, `Right`
@@ -132,6 +132,6 @@ scrollWheelAmount    | float          |
 scrollWheelDirection | enum           | Values: `Horizontal`, `Vertical`
 
 ## UIMultiStateButton
-- See [Skin module reference - 1.6 Working with UIMultiStateButtons](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference#1.6-working-with uimultistatebuttons)
+- See [Skin module reference - 1.7 Working with UIMultiStateButtons](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference)
 
 and many more. You can look up properties using ModTools or by opening `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll` with [ILSpy](http://ilspy.net/) and looking at the list of `ColossalManaged.UI` classes and their properties.
