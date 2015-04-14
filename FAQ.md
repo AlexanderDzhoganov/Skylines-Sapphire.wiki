@@ -1,6 +1,13 @@
 ### 1. My skin is broken on different aspect ratios. How do I fix it?
 
-If your skin is changing/ breaking on different aspect ratios that means you haven't set the proper `<anchor>` tags for your UI components. Make sure that each component is anchored where it should be e.g. the default "Esc" button is on the top-right of the screen and its anchor tag is `<anchor>Top|Right</anchor>`. By using proper `<anchor>`s you can make your skin work on any aspect ratio/ resolution.
+If your skin is changing/ breaking on different aspect ratios that means you haven't set the proper `<anchor>` tags for your UI components. Make sure that each component is anchored where it should be e.g. the default "Esc" button is on the top-right of the screen and its anchor tag is `<anchor>Top|Right</anchor>`. By using proper `<anchor>`s you can make your skin work on any aspect ratio/ resolution. 
+
+In addition to the `<anchor>`s you can manually designate specific properties for different aspects by using the `aspect` attribute for any property. Example:
+```xml
+<Component name="FooBar">
+  <relativePosition aspect="16:9">120.0, 12.0</relativePosition>
+  <relativePosition aspect="16:10">130.0, 14.0</relativePosition>
+```
 
 ### 2. How to find a UI component within the hierarchy if I know only its name?
 
