@@ -2,8 +2,8 @@
 
 #### Properties shared by all components
 
-Property name      | Type    | Description
--------------------|-----------------------------------------------------------------------
+Name               | Type    | Description
+-------------------|---------|-------------------------------------------------------------
 `isEnabled`        | bool    | Controls whether the component is enabled (e.g. button is clickable)
 `isVisible`        | bool    | Controls whether the component is visible
 `isInteractive`    | bool    |
