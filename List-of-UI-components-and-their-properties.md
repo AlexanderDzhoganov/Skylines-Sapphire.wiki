@@ -8,9 +8,9 @@ Name                 | Type    | Description
 isEnabled            | bool    | Controls whether the component is enabled (e.g. button is clickable)
 isVisible            | bool    | Controls whether the component is visible
 isInteractive        | bool    |
-autoSize             | bool    | Auto-sized components will auto-resize to fit theor contents
+autoSize             | bool    | Auto-sized components will auto-resize to fit their contents
 clipChildren         | bool    | Whether the component will clip its children or not
-anchor               | enum    | Anchor of the component e.g. <anchor>Top|Right</anchor>. 
+anchor               | enum    | Anchor of the component e.g. <anchor>Top|Right</anchor>. Values: `TopRight`, `TopLeft`, `BottomRight`, `BottomLeft`
 opacity              | float   | Opacity of the component from 0.0 to 1.0
 color                | Color32 | Color tint of the component. Will be multiplied with the sprite.
 disabledColor        | Color32 | Color tint of the component when isEnabled = false
