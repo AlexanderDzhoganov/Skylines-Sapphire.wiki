@@ -150,4 +150,84 @@ scrollWheelDirection | enum           | Values: `Horizontal`, `Vertical`
 ## UIMultiStateButton
 - See [Skin module reference - 1.7 Working with UIMultiStateButtons](https://github.com/AlexanderDzhoganov/Skylines-Sapphire/wiki/Skin-module-reference#16-working-with-uimultistatebuttons)
 
+## UICheckBox
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIColorField
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIDragHandle
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIDropDown
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIGraph
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIListBox
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIProgressBar
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIRadialChart
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIRadialSprite
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIResizeHandle
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIScrollbar
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UISlicedSprite
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UITabstrip
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UITextField
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UITiledSprite
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
+## UIUriSprite
+
+Name                 | Type           | Description
+---------------------|----------------|--------------------------------------
+
 and many more. You can look up properties using ModTools or by opening `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\Cities_Data\Managed\ColossalManaged.dll` with [ILSpy](http://ilspy.net/) and looking at the list of `ColossalManaged.UI` classes and their properties.
