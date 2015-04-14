@@ -1,5 +1,5 @@
 # Sapphire
-## Basic guide
+## Beginner's Guide
 
 ### Subscribe to Sapphire on [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=421770876)
 
