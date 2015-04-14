@@ -8,6 +8,22 @@ FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 - [UILabel](#uilabel)
 - [UIScrollablePanel](#uiscrollablepanel)
 - [UIMultiStateButton](#uimultistatebutton)
+- UICheckBox
+- UIColorField
+- UIDragHandle
+- UIDropDown
+- UIGraph
+- UIListBox
+- UIProgressBar
+- UIRadialChart
+- UIRadialSprite
+- UIResizeHandle
+- UIScrollbar
+- UISlicedSprite
+- UITabstrip
+- UITextField
+- UITiledSprite
+- UIUriSprite
 
 ## Properties shared by all components
 
