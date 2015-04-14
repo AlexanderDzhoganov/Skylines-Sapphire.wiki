@@ -1,11 +1,11 @@
 ### Table of contents
-- 1.0 Overview of a module
-- 1.1 List of supported component types
-- 1.2 Matching components with regular expressions
-- 1.3 Optional matching
-- 1.4 Sticky properties
-- 1.5 Raw colors
-- 1.6 Working with UIMultiStateButtons
+- 1.0 [Overview of a module](#10-overview-of-a-module)
+- 1.1 [List of supported component types](#11-list-of-supported-net-types)
+- 1.2 [Matching components with regular expressions](#12-matching-components-with-regular-expressions)
+- 1.3 [Optional matching](#13-optional-matching)
+- 1.4 [Sticky properties](#14-sticky-properties)
+- 1.5 [Raw colors](#15-raw-colors)
+- 1.6 [Working with UIMultiStateButtons](#16-working-with-uimultistatebuttons)
 
 ### 1.0 Overview of a module
 
