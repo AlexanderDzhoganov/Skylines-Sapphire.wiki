@@ -18,13 +18,13 @@ area                 | Rect    |
 limits               |         |
 size                 | Vector2 | Size of the component in pixels e.g `<size>16.0, 12.0</size>`
 relativePosition     | Vector3 | Position of the component (in pixels) relative to its parent
-pivot                | enum    |
+pivot                | enum    | Values: `TopLeft`, `TopCenter`, `TopRight`, `MiddleLeft`, `MiddleCenter`, `MiddleRight`, `BottomLeft`, `BottomCenter`,	`BottomRight`, `Arbitrary`
 arbitraryPivotOffset |         | 
 zOrder               | int     | Z-order of the component. Components with higher zOrder values will appear in front of components with  lower ones.
 width, height        | float   | same as `<size>` but split into two different properties
 minimumSize          | Vector2 | Minimum size of the component
 maximumSize          | Vector2 | Maximum size of the component
-tooltipAnchor        | enum    |
+tooltipAnchor        | enum    | Values: `TopRight`, `TopLeft`, `BottomRight`, `BottomLeft`
 bringTooltipToFront  | bool    | 
 tooltip              | string  | Tooltip message when you hover over the component
 
