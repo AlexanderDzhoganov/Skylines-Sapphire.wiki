@@ -93,19 +93,21 @@ disabledColor               | Color32        | Tint color when `buttonState`=`Di
 
 ## UILabel
 
-- `atlas` - SpriteAtlas - Sprite atlas that this component uses
-- `backgroundSprite` - string
-- `prefix` - string
-- `suffix` - string
-- `text` - string
-- `textColor` - Color32
-- `autoSize` - bool
-- `autoHeight` - bool
-- `wordWrap` - bool
-- `textAlignment` - `Left`, `Center`, `Right`
-- `verticalAlignment` - `Top`, `Middle`, `Bottom`
-- `padding` - RectOffset
-- `tabSize`
+Name              | Type           | Description
+------------------|----------------|-------------------------------------------------------------
+atlas             | UITextureAtlas | Sprite atlas that this component uses
+backgroundSprite  | string         | Background sprite
+prefix            | string         | Label text prefix
+suffix            | string         | Label text suffix
+text              | string         | Label text
+textColor         | Color32        | Color of the label's text
+autoSize          | bool           | 
+autoHeight        | bool           | 
+wordWrap          | bool           | 
+textAlignment     | enum           | Values: `Left`, `Center`, `Right`
+verticalAlignment | enum           | Values: `Top`, `Middle`, `Bottom`
+padding           | RectOffset     | 
+tabSize           |                | 
 
 ## UIScrollablePanel
 
