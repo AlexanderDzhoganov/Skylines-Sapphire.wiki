@@ -1,6 +1,14 @@
 #### WORK IN PROGRESS - A LOT OF INFO FROM THIS SECTION IS STILL MISSING
 #### FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 
+## Table of Contents
+- [Properties shared by all components](#Properties-shared-by-all-components)
+- [UIPanel](#UIPanel)
+- [UIButton](#UIButton)
+- [UILabel](#UILabel)
+- [UIScrollablePanel](#UIScrollablePanel)
+- [UIMultiStateButton](#UIMultiStateButton)
+
 ## Properties shared by all components
 
 Name                 | Type    | Description
