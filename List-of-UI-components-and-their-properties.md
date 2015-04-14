@@ -6,8 +6,8 @@ FEEL FREE TO CONTRIBUTE NEW INFORMATION TO THIS PAGE
 - [UIPanel](#uipanel)
 - [UIButton](#uibutton)
 - [UILabel](#uilabel)
-- [UIScrollablePanel](#uiscrollablePanel)
-- [UIMultiStateButton](#uimultiStateButton)
+- [UIScrollablePanel](#uiscrollablepanel)
+- [UIMultiStateButton](#uimultistatebutton)
 
 ## Properties shared by all components
 
