@@ -213,7 +213,7 @@ where `myUIComponent` is the name of the UI component you're looking for (the sa
 
 You can publish your skin on Steam's Workshop like any other code mod. Go to Content -> Mods in C:S and use the 'Share' button on your skin's entry in the list. Users who subscribe to your skin will automatically have it visible in their Sapphire skins list. If you want to update your skin, you can do it like other code mods - delete the mod's folder from AppData, subscribe to it in the workshop and then edit it from its workshop folder and use the 'Update' button in-game. 
 
-** Do not forget to add Sapphire as a dependency in your mod's workshop page using the `Add/Remove Required Items` link on the right panel. **
+**Do not forget to add Sapphire as a dependency in your mod's workshop page using the `Add/Remove Required Items` link on the right panel.**
 
 Note that if a user subscribes to your skin but not to Sapphire itself it will not trigger any errors, your skin will remain inactive until Sapphire is installed.
 
